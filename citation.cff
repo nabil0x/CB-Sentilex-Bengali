@@ -11,7 +11,8 @@ authors:
     family-names: Hafsa
     orcid: "https://orcid.org/0009-0009-0931-6646"
     email: hafsa.ju.2026@gmail.com
-repository-code: "https://github.com/annnasernabil/bb-sentilex-bengali"
+doi: "10.5281/zenodo.21337423"
+repository-code: "https://github.com/nabil0x/CB-Sentilex-Bengali"
 license: MIT
 preferred-citation:
   type: article

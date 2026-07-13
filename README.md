@@ -1,6 +1,7 @@
 # CB-SentiLex: Bangladesh Bank Monetary Policy Stance Detection Benchmark
 
 **Version**: 1.0  
+**DOI**: [10.5281/zenodo.21337423](https://doi.org/10.5281/zenodo.21337423)  
 **License**: MIT  
 **Paper**: "CB-SentiLex: An Auditable Weak-Supervision Framework for Central Bank Stance Detection with a Bangladesh Bank Benchmark"
 
@@ -99,8 +100,8 @@ If you use this dataset, please cite:
   author={Ann Naser Nabil and Umme Hafsa},
   year={2026},
   publisher={Zenodo},
-  doi={10.5281/zenodo.XXXXXXX},
-  url={https://zenodo.org/records/XXXXXXX}
+  doi={10.5281/zenodo.21337423},
+  url={https://zenodo.org/records/21337423}
 }
 ```
 
