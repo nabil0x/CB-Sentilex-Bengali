@@ -1,5 +1,7 @@
 # CB-SentiLex: Bangladesh Bank Monetary Policy Stance Detection Benchmark
 
+**Project page:** [research.glyphsmith.dev/cb-sentilex](https://research.glyphsmith.dev/cb-sentilex), part of [Glyphsmith](https://glyphsmith.dev/), the research and engineering practice of Ann Naser Nabil.
+
 **Version**: 1.0  
 **DOI**: [10.5281/zenodo.21337423](https://doi.org/10.5281/zenodo.21337423)  
 **License**: MIT  
